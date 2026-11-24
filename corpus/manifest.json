@@ -1,0 +1,61 @@
+{
+  "built_at": "2026-11-24T22:59:52",
+  "docs": [
+    {
+      "doc_id": "00-总大纲",
+      "sha256": "b3a94446235c7c3a",
+      "chars": 7950,
+      "sections": 28,
+      "chunks": 32
+    },
+    {
+      "doc_id": "01-当前状态",
+      "sha256": "e2f9b6e4d871fb7f",
+      "chars": 7996,
+      "sections": 17,
+      "chunks": 26
+    },
+    {
+      "doc_id": "02-知识手册",
+      "sha256": "c9f00debbd7d7444",
+      "chars": 23761,
+      "sections": 86,
+      "chunks": 98
+    },
+    {
+      "doc_id": "03-算法题库",
+      "sha256": "d34d3ad1751da628",
+      "chars": 48455,
+      "sections": 214,
+      "chunks": 233
+    },
+    {
+      "doc_id": "04-八股题库",
+      "sha256": "2395c931a6c0f04e",
+      "chars": 10027,
+      "sections": 50,
+      "chunks": 52
+    },
+    {
+      "doc_id": "05-资源与环境",
+      "sha256": "c6c4412d895df063",
+      "chars": 4556,
+      "sections": 18,
+      "chunks": 19
+    },
+    {
+      "doc_id": "06-项目终局",
+      "sha256": "dad24091f375a2b7",
+      "chars": 5586,
+      "sections": 21,
+      "chunks": 25
+    },
+    {
+      "doc_id": "07-AI应用八股",
+      "sha256": "786755c4902e4dc5",
+      "chars": 7605,
+      "sections": 29,
+      "chunks": 32
+    }
+  ]
+}

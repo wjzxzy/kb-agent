@@ -1,0 +1,15 @@
+.venv/
+.deps/
+.pysite/
+.model/
+.hf/
+.tmp/
+.pip-tmp/
+data/
+tests/.tmp/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.pytest_cache/

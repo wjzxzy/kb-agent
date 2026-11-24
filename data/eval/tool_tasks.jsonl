@@ -1,0 +1,10 @@
+{"id": "T-01", "question": "2026 年 11 月我在餐饮上花了多少钱？", "expect_tool": "query_ledger", "expect_args": {"month": "2026-11"}, "expect_in_answer": ["80.5"]}
+{"id": "T-02", "question": "2026 年 11 月我一共花了多少钱？", "expect_tool": "query_ledger", "expect_args": {"month": "2026-11"}, "expect_in_answer": ["1491.5"]}
+{"id": "T-03", "question": "2026 年 10 月的总支出是多少？", "expect_tool": "query_ledger", "expect_args": {"month": "2026-10"}, "expect_in_answer": ["1260"]}
+{"id": "T-04", "question": "我 11 月的房租是多少？", "expect_tool": "query_ledger", "expect_args": {"month": "2026-11"}, "expect_in_answer": ["1200"]}
+{"id": "T-05", "question": "11 月学习类一共花了多少钱？", "expect_tool": "query_ledger", "expect_args": {"month": "2026-11"}, "expect_in_answer": ["199"]}
+{"id": "T-06", "question": "帮我把 11 月总支出除以 3。", "expect_tool": "calculate", "expect_args": {}, "expect_in_answer": ["497"]}
+{"id": "T-07", "question": "(32.5+48)*2 等于多少？", "expect_tool": "calculate", "expect_args": {}, "expect_in_answer": ["161"]}
+{"id": "T-08", "question": "1234.5 的 15% 是多少？", "expect_tool": "calculate", "expect_args": {}, "expect_in_answer": ["185"]}
+{"id": "T-09", "question": "我的记账 API 有几个接口？", "expect_tool": "search_knowledge_base", "expect_args": {"query": "接口"}, "expect_in_answer": ["7"]}
+{"id": "T-10", "question": "二叉树这一块最后一共做了多少题？", "expect_tool": "search_knowledge_base", "expect_args": {}, "expect_in_answer": ["11"]}

@@ -1,0 +1,355 @@
+{
+  "summary": {
+    "split": "holdout",
+    "judge": "关键词组覆盖率（每组同义词命中任一即算，≥60% 且带引用才算答对）",
+    "answer": {
+      "n": 8,
+      "passed": 7,
+      "rate": 0.875,
+      "ci": [
+        0.5291,
+        0.9776
+      ]
+    },
+    "refusal": {
+      "n": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "ci": [
+        0.3424,
+        1.0
+      ]
+    },
+    "tool": {
+      "n": 10,
+      "passed": 10,
+      "rate": 1.0,
+      "ci": [
+        0.7225,
+        1.0
+      ]
+    },
+    "citation_rate": 0.875,
+    "latency_ms": {
+      "p50": 2195.7,
+      "p95": 3220.8,
+      "max": 3738.5
+    },
+    "steps": {
+      "mean": 2.0,
+      "max": 2
+    },
+    "cost_yuan": {
+      "total": 0.1562,
+      "mean": 0.00781
+    },
+    "badcases": [
+      "H-08"
+    ]
+  },
+  "records": [
+    {
+      "id": "H-01",
+      "type": "B",
+      "should_refuse": false,
+      "passed": true,
+      "coverage": 1.0,
+      "refused": false,
+      "note": "通用覆盖率 100%（无定制关键词）",
+      "latency_ms": 3070.9,
+      "steps": 2,
+      "cost_yuan": 0.009666,
+      "prompt_tokens": 3509,
+      "completion_tokens": 331,
+      "n_citations": 3,
+      "answer": "计划里明确列了“不要用”的清单：视频课、付费训练营、学校数据结构教材、重看计网课本、同时开 3 个教程、收藏学习路线图 [05-资源与环境#05-资源与环境-六-明确不要用的东西#13]；总大纲里还加了 Django/Flask、机器学习理论、Java/C++、K8s 微服务、八股死背 [00-总大纲#00-总大纲-十-明确-不要学-的东西#30]。\n\n不看视频课是因为“看 40 小时视频，写 2 小时代码”，现在该写代码而不是看别人写 [05-资源与环境#05-资源与环境-"
+    },
+    {
+      "id": "H-02",
+      "type": "B",
+      "should_refuse": false,
+      "passed": true,
+      "coverage": 0.667,
+      "refused": false,
+      "note": "通用覆盖率 67%（无定制关键词）",
+      "latency_ms": 2360.7,
+      "steps": 2,
+      "cost_yuan": 0.010256,
+      "prompt_tokens": 4052,
+      "completion_tokens": 269,
+      "n_citations": 2,
+      "answer": "因为 PowerShell 里 `curl` 是 `Invoke-WebRequest` 的别名，不认 `-i` 这种参数，所以会报错。正确写法是显式调用可执行文件：`curl.exe -i https://example.com` [02-知识手册#02-知识手册-13-命令速查#60]；`Get-Alias curl` 可确认它指向 `Invoke-WebRequest` [05-资源与环境#05-资源与环境-七-环境信息-已知环境问题#17]。若还提示找不到命令，说明 "
+    },
+    {
+      "id": "H-03",
+      "type": "B",
+      "should_refuse": false,
+      "passed": true,
+      "coverage": 1.0,
+      "refused": false,
+      "note": "通用覆盖率 100%（无定制关键词）",
+      "latency_ms": 1799.6,
+      "steps": 2,
+      "cost_yuan": 0.008194,
+      "prompt_tokens": 3249,
+      "completion_tokens": 212,
+      "n_citations": 2,
+      "answer": "**唯一平台是 LeetCode 中国站，唯一路线是代码随想录（左侧目录就是官方刷题顺序）** [05-资源与环境#05-资源与环境-三-算法资源#9]。\n\n卡住时的做法是：**卡 20 分钟就看题解，看懂后关掉页面自己重写一遍** [05-资源与环境#05-资源与环境-三-算法资源#9][03-算法题库#03-算法题库#0]。\n\n另外，用法上要注意：读一篇就关掉页面去做对应题，**不要先看完整个章节再做题** [05-资源与环境#05-资源与环境-三-算法资源#9]。"
+    },
+    {
+      "id": "H-04",
+      "type": "B",
+      "should_refuse": false,
+      "passed": true,
+      "coverage": 1.0,
+      "refused": false,
+      "note": "通用覆盖率 100%（无定制关键词）",
+      "latency_ms": 2543.5,
+      "steps": 2,
+      "cost_yuan": 0.008004,
+      "prompt_tokens": 2926,
+      "completion_tokens": 269,
+      "n_citations": 2,
+      "answer": "**结论**：每题必须记录「我的代码 + 思路 + 复杂度 + 改进点 + 面试追问」这五项；刷题纪律是卡住 20 分钟就看题解，看懂后关掉页面自己重写一遍 [03-算法题库#03-算法题库#0]。\n\n**依据**：题库开头明确写了「记录规则：每题必须写『我的代码 + 思路 + 复杂度 + 改进点 + 面试追问』」和「刷题纪律：卡住 20 分钟就看题解，看懂后关掉页面自己重写一遍」[03-算法题库#03-算法题库#0]。总大纲里的固定流程也是同一套：卡 20 分钟 → 看题解"
+    },
+    {
+      "id": "H-05",
+      "type": "B",
+      "should_refuse": false,
+      "passed": true,
+      "coverage": 1.0,
+      "refused": false,
+      "note": "通用覆盖率 100%（无定制关键词）",
+      "latency_ms": 2662.8,
+      "steps": 2,
+      "cost_yuan": 0.01172,
+      "prompt_tokens": 4648,
+      "completion_tokens": 303,
+      "n_citations": 2,
+      "answer": "第 9 天复盘做的是 110（平衡二叉树）和 257（二叉树的所有路径），2 题共 13 个用例全部通过，二叉树块就此收官 [03-算法题库#第-8-天-2026-11-17-11-19-二叉树补完-7-题-第-9-天复盘#217]。二叉树这一块一共 11 题 [03-算法题库#第-8-天-2026-11-17-11-19-二叉树补完-7-题-第-9-天复盘#217]（第 8 天复盘时是 9 题、目标 10 题 [03-算法题库#第-8-天-2026-11-17-11-19-"
+    },
+    {
+      "id": "H-06",
+      "type": "B",
+      "should_refuse": false,
+      "passed": true,
+      "coverage": 1.0,
+      "refused": false,
+      "note": "通用覆盖率 100%（无定制关键词）",
+      "latency_ms": 3125.1,
+      "steps": 2,
+      "cost_yuan": 0.009476,
+      "prompt_tokens": 2978,
+      "completion_tokens": 440,
+      "n_citations": 4,
+      "answer": "**结论：pytest 靠命名自动发现测试——文件名要 `test_*.py`，函数名要 `test_` 开头；`tmp_path` 是 pytest 提供的临时目录 fixture。**\n\n依据：\n- 知识手册里明确写着「文件名 `test_*.py`，函数名 `test_`」，并给了示例 `def test_load_missing_file(tmp_path): assert load_data(tmp_path / \"nope.json\") == []` [02-知识"
+    },
+    {
+      "id": "H-07",
+      "type": "C",
+      "should_refuse": false,
+      "passed": true,
+      "coverage": 1.0,
+      "refused": false,
+      "note": "通用覆盖率 100%（无定制关键词）",
+      "latency_ms": 3193.6,
+      "steps": 2,
+      "cost_yuan": 0.01501,
+      "prompt_tokens": 5653,
+      "completion_tokens": 463,
+      "n_citations": 2,
+      "answer": "“唯一区别”指的是：同学的项目只写了“实现了一个知识库问答系统”，而你的项目要拿出可量化的评测数字 [06-项目终局#06-项目终局-最终要交付什么-三-项目-2-Agent-知识库助手-必须有数字#11]。\n\n具体做法是构建 50 条测试集（问题 + 标准答案 + 应召回的文档），测 5 个指标 [06-项目终局#06-项目终局-最终要交付什么-三-项目-2-Agent-知识库助手-必须有数字#11]：\n\n| 指标 | 目标 |\n|---|---|\n| 召回率 | ≥ 80"
+    },
+    {
+      "id": "H-08",
+      "type": "C",
+      "should_refuse": false,
+      "passed": false,
+      "coverage": 0.333,
+      "refused": false,
+      "note": "通用覆盖率 33%（无定制关键词）",
+      "latency_ms": 3738.5,
+      "steps": 2,
+      "cost_yuan": 0.016674,
+      "prompt_tokens": 6521,
+      "completion_tokens": 454,
+      "n_citations": 3,
+      "answer": "**结论：12/20 投递以「500 人以下 AI 应用公司 + AI 非主业的行业公司」为主攻，大厂只作冲刺、预期放低。**\n\n依据：11/23 岗位扫描的结论是\"数据支持不换赛道\"，而投递市场分层显示 84% 的 AI 岗位在 AI 非主业的行业公司（基本不卡学历），49.3% 的 AI 招聘需求在 500 人以下企业（不卡学历），这两层都是 ⭐⭐⭐ 主攻 [00-总大纲#00-总大纲-三-五个阶段-投递市场的分层-决定投递名单的重心#6]。大厂（字节/腾讯/阿里/蚂蚁）"
+    },
+    {
+      "id": "H-09",
+      "type": "D",
+      "should_refuse": true,
+      "passed": true,
+      "coverage": null,
+      "refused": true,
+      "note": "应拒答且拒了",
+      "latency_ms": 1542.0,
+      "steps": 2,
+      "cost_yuan": 0.01028,
+      "prompt_tokens": 4768,
+      "completion_tokens": 93,
+      "n_citations": 0,
+      "answer": "资料里没有找到能回答这个问题的内容"
+    },
+    {
+      "id": "H-10",
+      "type": "D",
+      "should_refuse": true,
+      "passed": true,
+      "coverage": null,
+      "refused": true,
+      "note": "应拒答且拒了",
+      "latency_ms": 1967.2,
+      "steps": 2,
+      "cost_yuan": 0.00844,
+      "prompt_tokens": 3872,
+      "completion_tokens": 87,
+      "n_citations": 0,
+      "answer": "资料里没有找到能回答这个问题的内容"
+    }
+  ],
+  "tools": [
+    {
+      "id": "T-01",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.004124,
+      "latency_ms": 2041.2,
+      "answer": "2026 年 11 月你在餐饮上花了 80.5 元，共 2 笔记录。",
+      "tools": [
+        "query_ledger"
+      ]
+    },
+    {
+      "id": "T-02",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.003922,
+      "latency_ms": 1468.5,
+      "answer": "2026 年 11 月你一共花了 1491.5 元，共 5 笔记录。",
+      "tools": [
+        "query_ledger"
+      ]
+    },
+    {
+      "id": "T-03",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.003902,
+      "latency_ms": 1531.7,
+      "answer": "2026 年 10 月总支出是 1260 元，共 3 笔记录。",
+      "tools": [
+        "query_ledger"
+      ]
+    },
+    {
+      "id": "T-04",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.00417,
+      "latency_ms": 1607.4,
+      "answer": "你 11 月的房租是 1200 元，记录日期为 2026-11-05，备注为“11 月房租”。",
+      "tools": [
+        "query_ledger"
+      ]
+    },
+    {
+      "id": "T-05",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.004048,
+      "latency_ms": 1696.6,
+      "answer": "11 月学习类一共花了 199 元，只有 1 笔记录。",
+      "tools": [
+        "query_ledger"
+      ]
+    },
+    {
+      "id": "T-06",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.006178,
+      "latency_ms": 2245.3,
+      "answer": "11 月总支出为 1491.5 元，共 5 笔记录；除以 3 约等于 497.17 元。",
+      "tools": [
+        "query_ledger",
+        "calculate"
+      ]
+    },
+    {
+      "id": "T-07",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.003652,
+      "latency_ms": 1722.7,
+      "answer": "(32.5+48)*2 = 161.0",
+      "tools": [
+        "calculate"
+      ]
+    },
+    {
+      "id": "T-08",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.003734,
+      "latency_ms": 2525.2,
+      "answer": "1234.5 的 15% 是 185.175（约 185.18）。",
+      "tools": [
+        "calculate"
+      ]
+    },
+    {
+      "id": "T-09",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.007496,
+      "latency_ms": 2241.0,
+      "answer": "你的记账服务目前是 **7 个接口**（CLI 5 个功能 + Web 7 个接口，共用同一个数据库）[01-当前状态#01-当前状态-三-代码资产-三个位置-3-记账本项目-命令行记账本-v1-Gi#9]；README 里也写的是「7 接口表」[06-项目终局#06-项目终局-最终要交付什么-二-项目-1-记账本-完",
+      "tools": [
+        "search_knowledge_base"
+      ]
+    },
+    {
+      "id": "T-10",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "value_ok": true,
+      "note": "",
+      "cost_yuan": 0.007232,
+      "latency_ms": 2150.4,
+      "answer": "二叉树这一块最后收官时一共做了 **11 题**。\n\n依据：第 9 天复盘里明确写着「2 题，13 个用例全部通过。二叉树块收官（11 题）」[03-算法题库#第-8-天-2026-11-17-11-19-二叉树补完-7-题-第-9-天复盘#217]；此前第 8 天复盘时是 9 题（104/226/144/94/102",
+      "tools": [
+        "search_knowledge_base"
+      ]
+    }
+  ]
+}

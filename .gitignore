@@ -1,0 +1,38 @@
+# 环境与密钥（绝不入库）
+.env
+.env.*
+!.env.example
+.venv/
+.deps/
+.pip-tmp/
+
+# 本机 pip / tempfile 权限补丁，换机器不需要
+.pysite/
+
+# 运行产物（都能用命令重建）
+data/index/
+data/traces/
+data/ledger/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/.tmp/
+.tmp/
+pytest-cache-files-*/
+
+# 本地缓存与调试残留
+jieba.cache
+probe*.txt
+
+# 沙箱里 pip/临时目录留下的不可读目录（删不掉，只能忽略）
+pip-*/
+pytest-of-*/
+
+# 大文件与模型：用 scripts/fetch_model.py 现场下载
+.model/
+.hf/
+fastembed_cache/
+
+# 编辑器
+.vscode/
+.idea/
