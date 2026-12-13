@@ -58,7 +58,7 @@ def main() -> int:
     if b2:
         rrf = b2["configs"]["RRF 融合"]
         add(f"- 检索层（不调模型）：RRF Recall@5 = {pct(rrf['recall5'] / rrf['n_answerable'])}，"
-            f"MRR@10 = {rrf['mrr_sum'] / rrf['n_answerable']:.3f}，检索 P95 = {rrf['p95_ms']:.1f} ms。")
+            f"MRR@5 = {rrf['mrr_sum'] / rrf['n_answerable']:.3f}，检索 P95 = {rrf['p95_ms']:.1f} ms。")
     add("- 最重要的反直觉结论：**混合检索没有赢过纯 BM25（Recall 打平、MRR 更低）**，"
         "原因是题库里 23/50 题问同一篇文档、措辞高度复用原文。见 §3。")
     add("")
@@ -74,7 +74,7 @@ def main() -> int:
     if b2:
         add("## 3. 检索层四行消融（40 可答 + 10 应拒）")
         add("")
-        add("| 方案 | Recall@5 | MRR@10 | 拒答 | 误拒 | 检索 P50 | 检索 P95 | 平均上下文 |")
+        add("| 方案 | Recall@5 | MRR@5 | 拒答 | 误拒 | 检索 P50 | 检索 P95 | 平均上下文 |")
         add("|---|---|---|---|---|---|---|---|")
         for name, r in b2["configs"].items():
             n = r["n_answerable"]
@@ -86,12 +86,18 @@ def main() -> int:
         add("")
         add("**怎么读这张表**（这是报告里最容易被追问的地方）：")
         add("")
-        add("1. RRF 的 Recall 与 BM25 相同（都是 36/40），MRR 反而低 0.038：融合把两路都排进前列，"
+        cfg = b2["configs"]
+        gap = (cfg["BM25 单路"]["mrr_sum"] - cfg["RRF 融合"]["mrr_sum"]) / cfg["BM25 单路"]["n_answerable"]
+        add(f"1. RRF 的 Recall 与 BM25 相同（都是 36/40），MRR 反而低 {gap:.3f}：融合把两路都排进前列，"
             "但正确答案常被向量路的高相似噪声挤后一位。")
         add("2. 向量单路 82.5%：召回到的是「讲同一件事的邻块」，不一定命中带答案的那块，"
             "所以 Recall 低、但端到端仍能答对（见 §4）。")
         add("3. 第 3/4 行 Recall 完全相同是设计：邻接扩展只往上下文里加邻居，不参与排序。")
         add("4. 拒答列只能拦住 3/10，其余靠答案层拒答补齐（§5）。")
+        add("")
+        add("> 指标口径：`retriever.search` 默认只返回 top5，所以这里的 MRR 实际是**前 5 名内的倒数排名（MRR@5）**，"
+            "第 6–10 名从未统计。若把评测改成显式取前 10 条重跑，三者变为 BM25 0.836 / 向量 0.743 / RRF 0.796"
+            "（差距 0.040，结论不变）——校准过一次，见 `docs/批2-交付报告.md` 附录。")
         add("")
 
     if e2e:
